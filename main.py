@@ -439,7 +439,7 @@ def main(disable_exit=False):
         vk_session2 = vk_api.VkApi(token=vk_token_value2,api_version=5.199)
         vk2 = vk_session2.get_api()
         
-        vk_end = "\n\nАктивировали ⁉\nС Вас ❤ и 💬\n\n\nПодключайте к нашему быстрому и безопасному КВН - 🚀 QPNet - https://vk.cc/cNtH3q"
+        vk_end = "\n\nАктивировали ⁉\nС Вас ❤ и 💬\n\n\nПроявляй активность, получай ключи бесплатно!"
         upload = VkUpload(vk_session)        
         driver = None
         webdriver_path = None
@@ -532,7 +532,7 @@ def main(disable_exit=False):
                     '-------------------------------------------------',
                     ''
                     ])
-                    _warning = '⚠️ Перед активацией ключом необходимо выйти из учётной записи ESET'
+                    _warning = '⚠️ Перед активацией ключом необходимо выйти из учётной записи ESET.\nКлюч активирует только 1 устройство!'
                     if args['key']:
                         _activate_list_tg = (
                             '✔ ESET Smart Security Premium\n'
@@ -646,7 +646,7 @@ def main(disable_exit=False):
                             '---------------------------------------------------------------------',
                             ''
                         ])
-                    _warning = '⚠️ Перед активацией ключом необходимо выйти из учётной записи ESET'
+                    _warning = '⚠️ Перед активацией ключом необходимо выйти из учётной записи ESET.\nКлюч активирует только 1 устройство!'
                     _activate_list_tg = (
                         '✔ ESET Smart Security Premium\n'
                         '✔ ESET Internet Security\n'

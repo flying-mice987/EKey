@@ -2,7 +2,7 @@ name: Generator Auto HOME
 
 on:
   schedule:
-    - cron: "12 * * * *"
+    - cron: "13 */1 * * *"
   workflow_dispatch:  # Optional: keep for manual testing
 
 jobs:
@@ -12,7 +12,7 @@ jobs:
       - name: Generate key on Linux
         run: |
           ACCOUNT=0
-          KEY=3
+          KEY=2
           MAIL=fakemail
           KEY_TYPE=--key
           BRANCH=main
@@ -50,7 +50,7 @@ jobs:
       - name: Generate key on macOS
         run: |
           ACCOUNT=0
-          KEY=3
+          KEY=2
           MAIL=fakemail
           KEY_TYPE=--key
           BRANCH=main
